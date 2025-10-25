@@ -1,0 +1,271 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+:root {
+  --gold-50: #fffbeb;
+  --gold-100: #fef3c7;
+  --gold-200: #fde68a;
+  --gold-300: #fcd34d;
+  --gold-400: #fbbf24;
+  --gold-500: #f59e0b;
+  --gold-600: #d97706;
+  --gold-700: #b45309;
+  --gold-800: #92400e;
+  --gold-900: #78350f;
+}
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .btn-primary {
+    @apply bg-gradient-to-r from-yellow-500 to-yellow-600 hover:from-yellow-600 hover:to-yellow-700 text-white px-8 py-4 rounded-2xl font-semibold transition-all duration-300 hover:shadow-lg hover:scale-105;
+  }
+  
+  .btn-secondary {
+    @apply bg-gray-800 hover:bg-gray-900 text-white px-8 py-4 rounded-2xl font-semibold transition-all duration-300;
+  }
+  
+  .btn-outline {
+    @apply border-2 border-yellow-500 text-yellow-600 hover:bg-yellow-500 hover:text-white px-6 py-3 rounded-2xl font-semibold transition-all duration-300;
+  }
+  
+  .card {
+    @apply bg-white rounded-lg shadow-sm border p-3 hover:shadow-md transition-shadow;
+  }
+  
+  .input-field {
+    @apply w-full px-6 py-4 border-2 border-gray-200 rounded-2xl focus:outline-none focus:ring-2 focus:ring-yellow-500 focus:border-yellow-500 transition-all duration-300;
+  }
+  
+  .product-card {
+    @apply bg-white rounded-3xl shadow-lg hover:shadow-xl transition-all duration-300 overflow-hidden border;
+  }
+  
+  .floating-cart {
+    @apply fixed bottom-6 right-6 bg-yellow-500 text-white p-4 rounded-full shadow-lg hover:shadow-xl transition-all duration-300 z-50;
+  }
+  
+  .hero-gradient {
+    @apply bg-gradient-to-br from-yellow-50 via-white to-yellow-100;
+  }
+  
+  .text-gradient {
+    @apply bg-gradient-to-r from-yellow-600 to-yellow-800 bg-clip-text text-transparent;
+  }
+  
+  /* Gold theme colors */
+  .text-gold-600 {
+    @apply text-yellow-600;
+  }
+  
+  .text-gold-700 {
+    @apply text-yellow-700;
+  }
+  
+  .bg-gold-100 {
+    @apply bg-yellow-100;
+  }
+  
+  .bg-gold-200 {
+    @apply bg-yellow-200;
+  }
+  
+  .bg-gold-400 {
+    @apply bg-yellow-400;
+  }
+  
+  .bg-gold-500 {
+    @apply bg-yellow-500;
+  }
+  
+  .bg-gold-600 {
+    @apply bg-yellow-600;
+  }
+  
+  .border-gold-100 {
+    @apply border-yellow-100;
+  }
+  
+  .border-gold-200 {
+    @apply border-yellow-200;
+  }
+  
+  .border-gold-500 {
+    @apply border-yellow-500;
+  }
+  
+  .ring-gold-500 {
+    @apply ring-yellow-500;
+  }
+  
+  .focus\:ring-gold-500\/20:focus {
+    @apply ring-yellow-500/20;
+  }
+  
+  .focus\:border-gold-500:focus {
+    @apply border-yellow-500;
+  }
+  
+  .hover\:text-gold-600:hover {
+    @apply text-yellow-600;
+  }
+  
+  .hover\:text-gold-700:hover {
+    @apply text-yellow-700;
+  }
+  
+  .hover\:bg-gold-50:hover {
+    @apply bg-yellow-50;
+  }
+  
+  .hover\:bg-gold-100:hover {
+    @apply bg-yellow-100;
+  }
+  
+  .hover\:border-gold-100:hover {
+    @apply border-yellow-100;
+  }
+  
+  .hover\:border-gold-200:hover {
+    @apply border-yellow-200;
+  }
+  
+  .group-hover\:text-gold-500:group-hover {
+    @apply text-yellow-500;
+  }
+  
+  .group-hover\:scale-110:group-hover {
+    @apply scale-110;
+  }
+  
+  /* Charcoal colors */
+  .text-charcoal-900 {
+    @apply text-gray-900;
+  }
+  
+  /* Font families */
+  .font-display {
+    font-family: 'Playfair Display', serif;
+  }
+  
+  /* Tanishq-inspired enhancements */
+  .luxury-gradient {
+    @apply bg-gradient-to-br from-yellow-400 via-yellow-500 to-yellow-600;
+  }
+  
+  .premium-shadow {
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04), 0 0 0 1px rgba(251, 191, 36, 0.1);
+  }
+  
+  .glass-effect {
+    @apply bg-white/80 backdrop-blur-md border border-white/20;
+  }
+  
+  .jewelry-card {
+    @apply bg-white rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-500 overflow-hidden border border-yellow-100/50;
+  }
+  
+  .jewelry-card:hover {
+    transform: translateY(-8px);
+  }
+  
+  .price-highlight {
+    @apply bg-gradient-to-r from-yellow-500 to-yellow-600 bg-clip-text text-transparent font-bold;
+  }
+  
+  .premium-button {
+    @apply bg-gradient-to-r from-yellow-500 via-yellow-600 to-yellow-700 hover:from-yellow-600 hover:via-yellow-700 hover:to-yellow-800 text-white font-semibold py-3 px-8 rounded-2xl transition-all duration-300 transform hover:scale-105 hover:shadow-xl;
+  }
+  
+  .elegant-border {
+    @apply border-2 border-gradient-to-r from-yellow-200 via-yellow-300 to-yellow-200;
+  }
+  
+  .shimmer {
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+    animation: shimmer 2s infinite;
+  }
+  
+  @keyframes shimmer {
+    0% { transform: translateX(-100%); }
+    100% { transform: translateX(100%); }
+  }
+  
+  .line-clamp-2 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  
+  .line-clamp-3 {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  
+  /* Custom scrollbar */
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 6px;
+  }
+  
+  .custom-scrollbar::-webkit-scrollbar-track {
+    @apply bg-yellow-50 rounded-full;
+  }
+  
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    @apply bg-yellow-300 rounded-full hover:bg-yellow-400;
+  }
+  
+  /* Luxury animations */
+  .fade-in-up {
+    animation: fadeInUp 0.6s ease-out;
+  }
+  
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  .bounce-in {
+    animation: bounceIn 0.8s ease-out;
+  }
+  
+  @keyframes bounceIn {
+    0% {
+      opacity: 0;
+      transform: scale(0.3);
+    }
+    50% {
+      opacity: 1;
+      transform: scale(1.05);
+    }
+    70% {
+      transform: scale(0.9);
+    }
+    100% {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+  
+  /* Premium focus states */
+  .premium-focus:focus {
+    @apply outline-none ring-4 ring-yellow-500/20 border-yellow-500;
+  }
+  
+  /* Luxury text effects */
+  .gold-text {
+    background: linear-gradient(135deg, #fbbf24, #f59e0b, #d97706);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+}
